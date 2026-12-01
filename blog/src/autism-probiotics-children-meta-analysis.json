@@ -1,0 +1,62 @@
+{
+  "slug": "autism-probiotics-children-meta-analysis",
+  "title": "Autism: Probiotics Show No Proven Behavior Benefit in Children",
+  "description": "A meta-analysis of 11 randomized trials with 756 autistic children found no significant behavior benefit from probiotics (p = 0.07). What it means.",
+  "date": "2026-12-01",
+  "disease": "autism",
+  "keywords": ["autism", "probiotics", "autism spectrum disorder", "meta-analysis", "gut symptoms", "children"],
+  "summary": "A systematic review and meta-analysis published November 27, 2026 in the European Journal of Pediatrics pooled 11 randomized trials with 756 children and teens with autism. Probiotics did not produce a significant improvement in behavior (p = 0.07), and the estimate was unstable. Autism is not a disease to be cured, and this review tested only one add-on product.",
+  "sections": [
+    {
+      "h": "What was published",
+      "p": [
+        "Researchers searched medical databases and trial registries for randomized controlled trials of oral probiotics in children and teens aged 2 to 18 with autism spectrum disorder. They found 11 trials with 756 children in total. The review was registered in advance (PROSPERO CRD420251274064) and appeared in the European Journal of Pediatrics on November 27, 2026."
+      ]
+    },
+    {
+      "h": "What the review found on behavior",
+      "p": [
+        "Probiotics did not produce a significant improvement in behavior (Hedges' g = -0.172, p = 0.07). The authors also report that this estimate was unstable: it changed when single trials were left out or the analysis was done in other ways.",
+        "A behavior effect that is not statistically significant and not stable cannot be called proven. The authors conclude that a behavioral benefit remains unproven."
+      ]
+    },
+    {
+      "h": "Stomach symptoms and safety",
+      "p": [
+        "Many autistic children have stomach and bowel problems, and researchers hoped probiotics might help. The trials measured these symptoms in different ways, so the authors could not combine them into one number. Their summary of the results was that effects were inconsistent, with improvements mostly within a group or borderline.",
+        "Side effects did not differ from placebo (risk difference 0.002, p = 0.79). The authors note that few events were recorded and they were not tracked the same way in every trial, so this reassures only for short-term use."
+      ]
+    },
+    {
+      "h": "Limits",
+      "ul": [
+        "Only one trial used a structured behavior therapy alongside the probiotic. Other trials reported usual care or did not say, so the review could not test whether therapy changes the result.",
+        "The trials used different probiotic products and measures.",
+        "A meta-analysis is only as strong as the trials in it."
+      ]
+    },
+    {
+      "h": "What it means for families",
+      "p": [
+        "The authors say routine use of probiotics for behavior in autism is not supported by current evidence, and that stomach symptoms remain a possible target for better-designed trials. Families who are considering supplements can discuss them with their child's doctor, especially if the child has ongoing stomach problems that deserve their own evaluation."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do probiotics help autism?",
+      "a": "This pooled review of 11 randomized trials with 756 children did not find a significant improvement in behavior (p = 0.07), and the result was unstable. The authors say routine use for behavior is not supported."
+    },
+    {
+      "q": "Is there a cure for autism?",
+      "a": "No. Autism is a lifelong difference in how the brain develops, not an illness with a cure, and this review did not test a cure. Support and therapies aim to help people with specific needs."
+    },
+    {
+      "q": "Are probiotics safe for autistic children?",
+      "a": "The review found no difference in side effects between probiotics and placebo, but few events were recorded and they were tracked inconsistently. A child's doctor can advise on whether a given product makes sense."
+    }
+  ],
+  "sources": [
+    { "title": "Efficacy and safety of probiotics in children and adolescents with autism spectrum disorder: a systematic review and meta-analysis", "publisher": "European Journal of Pediatrics, November 27, 2026 (PubMed 43102633)", "url": "https://pubmed.ncbi.nlm.nih.gov/43102633/" }
+  ]
+}

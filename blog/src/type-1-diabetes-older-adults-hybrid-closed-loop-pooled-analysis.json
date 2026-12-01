@@ -1,0 +1,65 @@
+{
+  "slug": "type-1-diabetes-older-adults-hybrid-closed-loop-pooled-analysis",
+  "title": "Type 1 Diabetes: Closed-Loop Insulin Pumps in Adults 60 and Older",
+  "description": "A pooled analysis of three trials in 149 older adults with type 1 diabetes found hybrid closed-loop pumps raised time in tight range from 42% to 50%.",
+  "date": "2026-12-01",
+  "disease": "type-1-diabetes",
+  "keywords": ["type 1 diabetes", "older adults", "hybrid closed loop", "automated insulin delivery", "time in tight range", "hypoglycemia"],
+  "summary": "A pooled analysis published November 27, 2026 in Diabetes Technology & Therapeutics combined three randomized trials in 149 adults aged 60 or older with type 1 diabetes. A hybrid closed-loop insulin system raised time in tight range (70-140 mg/dL) from 42% to 50% compared with a sensor-augmented pump. Type 1 diabetes has no cure, and this is a study of a management tool.",
+  "sections": [
+    {
+      "h": "What was published",
+      "p": [
+        "Researchers pooled individual-level data from three randomized crossover trials, called ORACL, DAN06 and AIDE-T1D. Each trial had adults aged 60 or older with type 1 diabetes try two ways of managing insulin, each for 12 to 16 weeks. The paper appeared in the journal Diabetes Technology & Therapeutics on November 27, 2026."
+      ]
+    },
+    {
+      "h": "The two systems compared",
+      "p": [
+        "A hybrid closed loop (HCL) is an insulin pump linked to a glucose sensor. A computer program adjusts insulin automatically, and the person still handles some tasks, such as announcing meals. The comparison was a sensor-augmented pump (SAP), which shows sensor readings but does not adjust insulin on its own."
+      ]
+    },
+    {
+      "h": "What the numbers showed",
+      "p": [
+        "The pooled group had 149 adults. Their average age was 69, they had lived with type 1 diabetes for about 40 years on average, and 48% were women.",
+        "Time in tight range means the share of the day with glucose between 70 and 140 mg/dL. It was 50% with the closed loop and 42% with the sensor-augmented pump. The estimated difference was 7.1 percentage points (95% confidence interval 6.0 to 8.3, p < 0.001). Time in the wider 70-180 mg/dL range also rose, and both low and high glucose readings decreased."
+      ],
+      "ul": [
+        "At the start, 30% of participants spent more than half of the day in tight range. With the closed loop, 50% did.",
+        "The gain in tight range was seen across subgroups, including age, how long people had diabetes, sex, kidney, eye or nerve complications, awareness of low blood sugar, and cognitive status.",
+        "Higher time in tight range was not linked to more time below 54 mg/dL."
+      ]
+    },
+    {
+      "h": "What the results do not show",
+      "p": [
+        "The trials were short, and the paper reports glucose measures rather than long-term health outcomes. The authors say older adults with enough thinking and daily-living ability can safely reach better glucose control with closed-loop systems. People in trials may differ from older adults in general.",
+        "This is a way to manage type 1 diabetes. It does not treat the cause of the disease."
+      ]
+    },
+    {
+      "h": "What it means for people with type 1 diabetes",
+      "p": [
+        "Fear of low blood sugar has made some doctors cautious about tight control in older adults. This analysis adds evidence that automated insulin delivery can raise time in range without more severe lows. Which device fits a person depends on their health, vision, comfort with technology and insurance, so it is a question for their diabetes care team."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is there a cure for type 1 diabetes?",
+      "a": "No. Type 1 diabetes has no cure today. Closed-loop systems help manage glucose, and this study did not test whether the disease can be cured."
+    },
+    {
+      "q": "Are hybrid closed-loop insulin pumps safe for older adults?",
+      "a": "In this pooled analysis of three randomized trials in 149 adults aged 60 or older, the closed loop reduced low-glucose time compared with a sensor-augmented pump, and higher time in tight range was not tied to more time below 54 mg/dL. The trials were short, so a doctor should weigh the choice for each person."
+    },
+    {
+      "q": "What is time in tight range?",
+      "a": "It is the share of the day a person's glucose stays between 70 and 140 mg/dL, a narrower target than the usual 70-180 mg/dL range. In this analysis it rose from 42% to 50% with a hybrid closed loop."
+    }
+  ],
+  "sources": [
+    { "title": "Effects of Hybrid Closed Loop Automated Insulin Delivery on Time in Tight Range and Hypoglycemic Outcomes Among Older Adults with Type 1 Diabetes: Participant-Level Pooled Analysis from Three Randomized Controlled Trials", "publisher": "Diabetes Technology & Therapeutics, November 27, 2026 (PubMed 43104671)", "url": "https://pubmed.ncbi.nlm.nih.gov/43104671/" }
+  ]
+}
