@@ -436,7 +436,7 @@ window.CURECHECKER_DISEASES = [
     palette: "pine",
     category: "Metabolic · Endocrine",
     summary: "More than 40 million Americans have diabetes, and 90–95% of them have type 2. There's no cure, but major weight loss brings remission for some.",
-    updated: "Nov 30, 2026",
+    updated: "Dec 3, 2026",
     search: "type 2 diabetes",
     pubmed: "\"type 2 diabetes\"[ti]",
     drugs: ["metformin", "tirzepatide", "semaglutide", "empagliflozin", "dapagliflozin", "canagliflozin", "dulaglutide", "sitagliptin", "pioglitazone", "orforglipron"],
