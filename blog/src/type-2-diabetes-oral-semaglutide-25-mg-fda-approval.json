@@ -1,0 +1,61 @@
+{
+  "slug": "type-2-diabetes-oral-semaglutide-25-mg-fda-approval",
+  "title": "FDA Approves a Higher 25 mg Semaglutide Pill for Type 2 Diabetes",
+  "description": "Novo Nordisk says the FDA approved a 25 mg dose of its once-daily semaglutide pill for adults with type 2 diabetes. It is a treatment, not a cure.",
+  "date": "2026-12-04",
+  "disease": "type-2-diabetes",
+  "keywords": ["oral semaglutide 25 mg", "Ozempic pill", "type 2 diabetes FDA approval", "PIONEER PLUS trial", "semaglutide pill", "type 2 diabetes treatment"],
+  "summary": "Novo Nordisk announced on December 3, 2026 that the FDA approved a 25 mg dose of its once-daily semaglutide pill (the Ozempic pill) for adults with type 2 diabetes. The results below are company-reported. Type 2 diabetes still has no cure.",
+  "sections": [
+    {
+      "h": "What was approved",
+      "p": [
+        "Novo Nordisk announced that the FDA approved a 25 mg dose of its once-daily oral semaglutide, sold as the Ozempic pill. It is approved for adults with type 2 diabetes, together with diet and exercise, to improve blood sugar control.",
+        "The approval also covers lowering the risk of major heart events in adults at high risk for them. The company expects to launch the 25 mg dose in the U.S. in January 2027. Lower doses (1.5 mg, 4 mg and 9 mg) launched in the U.S. in May 2026."
+      ]
+    },
+    {
+      "h": "What the trial tested",
+      "p": [
+        "The company says the approval rests on PIONEER PLUS, a randomized, double-blind phase 3b trial that lasted 68 weeks. It enrolled 1,606 adults whose blood sugar was not controlled on one to three oral medicines. It compared oral semaglutide at 14 mg, 25 mg and 50 mg.",
+        "The main measure was the change in HbA1c, a blood test that reflects average blood sugar over about three months, from the start to week 52. At the start, average HbA1c was 9.0% and average body weight was 96.4 kg."
+      ]
+    },
+    {
+      "h": "What was reported",
+      "ul": [
+        "HbA1c fell by 1.9 percentage points on 25 mg, compared with 1.5 points on 14 mg.",
+        "Body weight fell by an average of 7.0 kg on 25 mg, compared with 4.5 kg on 14 mg. The company says both differences were statistically significant. The weight figure assumes everyone took the drug as directed.",
+        "The company says stomach-related side effects were mostly mild to moderate."
+      ]
+    },
+    {
+      "h": "What this does and does not mean",
+      "p": [
+        "These figures come from the company's own announcement, not from a peer-reviewed paper we have read. This is a higher dose of a drug already in use, and it is a treatment that helps control blood sugar. It is not a cure.",
+        "Some people can reach remission of type 2 diabetes, but remission is not a cure and diabetes can come back. People should talk with their own doctor about any medicine. Cure Checker does not give medical advice."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the Ozempic pill a cure for type 2 diabetes?",
+      "a": "No. Type 2 diabetes has no cure today. The pill is a treatment that helps control blood sugar, and it is approved for use with diet and exercise."
+    },
+    {
+      "q": "What is new about the 25 mg semaglutide pill?",
+      "a": "It is a higher dose of the once-daily semaglutide pill. Novo Nordisk says that in a 1,606-person trial, HbA1c fell by 1.9 points on 25 mg versus 1.5 points on 14 mg at week 52."
+    },
+    {
+      "q": "When will the 25 mg Ozempic pill be available?",
+      "a": "Novo Nordisk says it expects a U.S. launch in January 2027."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Novo's Ozempic pill, the only oral GLP-1 peptide for adults with type 2 diabetes, now FDA approved in a higher 25 mg dose",
+      "publisher": "Novo Nordisk press release via BioSpace, December 2026",
+      "url": "https://www.biospace.com/press-releases/novos-ozempic-pill-the-only-oral-glp-1-peptide-for-adults-with-type-2-diabetes-now-fda-approved-in-a-higher-25-mg-dose"
+    }
+  ]
+}
