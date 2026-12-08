@@ -102,8 +102,15 @@ window.CURECHECKER_REGISTRY = {
     },
     "parkinsons": {
       "ctis": {
-        "total": 76,
+        "total": 77,
         "newest": [
+          {
+            "id": "2025-523561-19-00",
+            "title": "A randomized, Phase 2a, double-blinded, biomarker-driven, placebo-controlled study to assess safety, CNS penetration, and target engagement of CP-6 in Parkinson’s disease – SLEIPNIR-1, a sub-protocol in the SLEIPNIR platform trial",
+            "sponsor": "Helse Bergen HF",
+            "countries": "Norway",
+            "decided": "07/12/2026"
+          },
           {
             "id": "2026-525364-18-00",
             "title": "A randomized, Phase 2a, double-blinded, biomarker-driven, placebo-controlled study to assess safety, CNS penetration, and target engagement of TQS-168 in Parkinson’s disease – SLEIPNIR-3, a sub-protocol in the SLEIPNIR platform trial",
@@ -138,20 +145,13 @@ window.CURECHECKER_REGISTRY = {
             "sponsor": "Vanqua Bio Inc.",
             "countries": "Netherlands, France, Spain, Germany",
             "decided": "01/09/2026"
-          },
-          {
-            "id": "2026-525450-11-00",
-            "title": "Bioequivalence study 3 to compare pharmacokinetics of Parkinson´s disease drugs in healthy volunteers",
-            "sponsor": "Orion Corporation",
-            "countries": "Czechia",
-            "decided": "10/08/2026"
           }
         ]
       }
     },
     "alzheimers": {
       "ctis": {
-        "total": 117,
+        "total": 116,
         "newest": [
           {
             "id": "2026-526902-34-00",
@@ -451,7 +451,7 @@ window.CURECHECKER_REGISTRY = {
             "id": "2026-526255-61-00",
             "title": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Study to Evaluate the Efficacy and Safety of Ensifentrine (MK-5884) Versus Placebo for the Prevention of COPD Exacerbations in Adults with a History of Moderate or Severe Exacerbations While Receiving Standard of Care (ENHANCE-3)",
             "sponsor": "Merck Sharp & Dohme LLC",
-            "countries": "Spain, Denmark, Netherlands, Italy, Norway, Sweden, Greece, Czechia, Germany",
+            "countries": "Spain, Denmark, Netherlands, Hungary, Poland, Italy, Norway, Sweden, Greece, Austria, Czechia, Germany",
             "decided": "01/12/2026"
           },
           {
