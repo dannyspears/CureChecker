@@ -1,0 +1,67 @@
+{
+  "slug": "cystic-fibrosis-spi-1005-ebselen-hearing-protection-phase-2b",
+  "title": "Cystic Fibrosis: SPI-1005 Protects Hearing in Phase 2b Trial",
+  "description": "A small Phase 2b trial in 35 adults with cystic fibrosis found the pill SPI-1005 reduced hearing damage from tobramycin. It does not treat CF itself.",
+  "date": "2026-12-08",
+  "disease": "cystic-fibrosis",
+  "keywords": [
+    "SPI-1005",
+    "ebselen",
+    "cystic fibrosis hearing loss",
+    "tobramycin ototoxicity",
+    "cystic fibrosis Phase 2b"
+  ],
+  "summary": "A Phase 2b trial in the Journal of Cystic Fibrosis (published November 30, 2026) tested SPI-1005, a pill containing ebselen, in 35 adults with cystic fibrosis. It reduced hearing damage from the antibiotic tobramycin. It protects against a side effect and does not treat CF itself.",
+  "sections": [
+    {
+      "h": "The problem",
+      "p": [
+        "People with cystic fibrosis (CF) often get tobramycin, an antibiotic given through a vein, to treat lung flare-ups. Tobramycin and similar antibiotics can damage hearing and the kidneys. The authors note that recent studies using standard hearing tests find high rates of this damage."
+      ]
+    },
+    {
+      "h": "What the trial tested",
+      "p": [
+        "The study was a double-blind, placebo-controlled Phase 2b trial at several centers. Adults with CF getting intravenous tobramycin were randomly assigned to SPI-1005 at 200, 400 or 600 mg, or placebo, twice a day for 21 days. In total, 35 people were treated.",
+        "SPI-1005 contains ebselen, which acts like an enzyme (GPx1) that helps protect cells. Hearing was measured with standard hearing tests, and people were checked 2 and 4 weeks after tobramycin ended."
+      ]
+    },
+    {
+      "h": "What was reported",
+      "ul": [
+        "Four weeks after tobramycin ended, the 400 mg and 600 mg doses reduced hearing damage compared with placebo.",
+        "Those doses also reduced blood markers of kidney strain (blood urea nitrogen and creatinine).",
+        "No treatment-related serious side effects occurred.",
+        "Other exploratory measures showed no effect."
+      ]
+    },
+    {
+      "h": "What this does and does not mean",
+      "p": [
+        "This was a very small trial, and several authors work for Sound Pharmaceuticals, the company developing SPI-1005. The drug is experimental and not approved. A larger trial is needed to confirm the results.",
+        "SPI-1005 aims to protect against an antibiotic side effect. It is not a treatment for CF itself, and CF has no cure. Cure Checker does not give medical advice."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can tobramycin cause hearing loss in cystic fibrosis?",
+      "a": "Yes. Tobramycin and similar antibiotics can damage hearing and kidneys. The trial authors say recent hearing tests find high rates of damage."
+    },
+    {
+      "q": "What is SPI-1005?",
+      "a": "SPI-1005 is an experimental pill containing ebselen. It is not approved. In a 35-person Phase 2b trial it reduced hearing damage from tobramycin at the 400 and 600 mg doses."
+    },
+    {
+      "q": "Does SPI-1005 treat cystic fibrosis?",
+      "a": "No. It aims to protect hearing and kidneys during antibiotic treatment. It does not treat the cause of CF."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Safety and efficacy of SPI-1005 for prevention of tobramycin-induced ototoxicity in cystic fibrosis: A phase 2 trial",
+      "publisher": "Journal of Cystic Fibrosis, November 30, 2026 (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113436/"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "slug": "lupus-gazyva-obinutuzumab-fda-approval",
+  "title": "FDA Approves Gazyva (Obinutuzumab) for Lupus in Adults",
+  "description": "Roche says the FDA approved Gazyva for adults with moderate-to-severe lupus (SLE) on standard therapy. It is a treatment, not a cure.",
+  "date": "2026-12-08",
+  "disease": "lupus",
+  "keywords": [
+    "Gazyva lupus",
+    "obinutuzumab SLE",
+    "lupus FDA approval",
+    "ALLEGORY trial",
+    "systemic lupus erythematosus treatment"
+  ],
+  "summary": "On December 4, 2026, Roche announced that the FDA approved Gazyva (obinutuzumab) for adults with moderate-to-severe systemic lupus erythematosus who are on standard therapy. The trial results are company-reported. Lupus still has no cure.",
+  "sections": [
+    {
+      "h": "What was approved",
+      "p": [
+        "Roche announced that the FDA approved Gazyva for adults with moderate-to-severe systemic lupus erythematosus (SLE) who are already getting standard therapy. Roche describes it as the first glycoengineered, Type II anti-CD20 therapy to directly target B cells in SLE.",
+        "Gazyva was already approved for lupus nephritis (lupus kidney disease), for some blood cancers and for some other kidney diseases. According to Roche, a European Commission decision on SLE is expected in the near future after a positive opinion from the EMA's CHMP."
+      ]
+    },
+    {
+      "h": "What the trial tested",
+      "p": [
+        "Roche says the approval rests on ALLEGORY, a Phase 3 placebo-controlled trial of about 300 people. Half got Gazyva plus standard therapy and half got placebo plus standard therapy."
+      ]
+    },
+    {
+      "h": "What was reported",
+      "ul": [
+        "At week 52, 76.7% on Gazyva had an SRI-4 response (a measure of lower lupus activity), compared with 53.5% on placebo.",
+        "80.0% on Gazyva reached a steroid dose of 7.5 mg a day or less, sustained from week 40 to week 52, compared with 54.1% on placebo.",
+        "People on Gazyva were less likely to have a lupus flare through week 52 (hazard ratio 0.58).",
+        "Roche reports no new safety signals."
+      ]
+    },
+    {
+      "h": "What this does and does not mean",
+      "p": [
+        "These numbers come from Roche's announcement, not from a paper we have read. Gazyva is a treatment that can help control lupus. It is not a cure, and lupus can still flare.",
+        "Whether a medicine is right for a person is a decision for them and their doctor. Cure Checker does not give medical advice."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is there a cure for lupus?",
+      "a": "No. Lupus has no cure today. Gazyva is a treatment that helps control the disease in adults who are already on standard therapy."
+    },
+    {
+      "q": "What is Gazyva (obinutuzumab) used for in lupus?",
+      "a": "The FDA approved it for adults with moderate-to-severe systemic lupus erythematosus who are on standard therapy. Roche says it targets B cells, a type of immune cell."
+    },
+    {
+      "q": "How well did Gazyva work in the lupus trial?",
+      "a": "Roche reports that at week 52, 76.7% on Gazyva had an SRI-4 response versus 53.5% on placebo, and flares were less likely (hazard ratio 0.58). These are company-reported results."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Roche announces FDA approval of Gazyva/Gazyvaro for systemic lupus erythematosus",
+      "publisher": "Roche, December 4, 2026",
+      "url": "https://roche.com/media/releases/med-cor-2026-12-04"
+    }
+  ]
+}
