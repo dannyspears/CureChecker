@@ -1,0 +1,55 @@
+{
+  "slug": "als-ulefnersen-fusion-full-results-fus-als",
+  "title": "ALS: Full Ulefnersen Phase 3 Results in FUS-ALS Presented",
+  "description": "Full Phase 3 FUSION data on ulefnersen in FUS-ALS: a combined measure favored the drug (p = 0.0005). What the numbers show and what happens next.",
+  "date": "2026-12-11",
+  "disease": "als",
+  "keywords": ["ulefnersen", "FUS-ALS", "FUSION trial", "ALS clinical trial", "ALS antisense", "ALS symposium"],
+  "summary": "In December 2026, full Phase 3 FUSION results for ulefnersen in FUS-ALS, an inherited form of ALS, were presented at the MND Association's international symposium. It beat placebo on a combined measure of survival and function. It is not approved, and ALS has no cure.",
+  "sections": [
+    {
+      "h": "What was reported",
+      "p": [
+        "Otsuka and Ionis presented the full FUSION data at the Motor Neurone Disease Association's 37th International Symposium on ALS/MND. Otsuka issued its release on December 8, 2026. The topline result was first reported in September 2026.",
+        "FUSION is a global, randomized, double-blind, placebo-controlled trial. The main analysis included 73 people. Ulefnersen is given into the spinal fluid and is designed to lower production of the FUS protein."
+      ]
+    },
+    {
+      "h": "The main results",
+      "p": [
+        "The main measure combined time to death or permanent ventilation, time to rescue treatment, and change in the ALS function score through day 505. It favored ulefnersen (p = 0.0005). These are combined measures, not survival alone.",
+        "A second combined measure counted death, permanent ventilation, rescue treatment or leaving the trial because of worsening. It was 72% lower with ulefnersen (hazard ratio 0.28; p = 0.0022). Neurofilament light chain, a blood marker of nerve damage, fell about 50% more than on placebo."
+      ]
+    },
+    {
+      "h": "Safety",
+      "p": [
+        "Severe side effects were reported in 21.4% of people on ulefnersen and 39.3% on placebo. Serious side effects were 28.6% versus 53.6%. Most side effects in both groups were mild or moderate."
+      ]
+    },
+    {
+      "h": "What happens next",
+      "p": [
+        "Ulefnersen is not approved. The FDA gave it fast track designation for FUS-ALS, and the FDA, the European Medicines Agency and Swissmedic gave it orphan drug status. Otsuka says it is talking with the FDA and other regulators about faster approval routes.",
+        "FUS-ALS is rare, so this result applies to a small group of people with a change in the FUS gene. It does not apply to other forms of ALS. The figures are company-reported and the full paper was not available when we wrote this. This post is not medical advice."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is there a cure for ALS?",
+      "a": "No. ALS has no cure. Ulefnersen is an investigational treatment for one inherited form, FUS-ALS, and is not approved."
+    },
+    {
+      "q": "Is ulefnersen approved by the FDA?",
+      "a": "Not yet. It has fast track and orphan designations, and Otsuka says it is discussing faster approval routes with regulators."
+    },
+    {
+      "q": "Does ulefnersen work for all types of ALS?",
+      "a": "The trial tested it only in people with a FUS gene change. The results do not show it helps other forms of ALS."
+    }
+  ],
+  "sources": [
+    { "title": "Ulefnersen hits function and survival end points in Phase 3 FUS-ALS trial", "publisher": "NeurologyLive, December 2026", "url": "https://www.neurologylive.com/view/ulefnersen-hits-function-survival-end-points-phase-3-fus-als-trial" }
+  ]
+}

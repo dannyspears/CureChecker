@@ -1,0 +1,59 @@
+{
+  "slug": "multiple-sclerosis-vidofludimus-phase-3-ensure-fails",
+  "title": "Multiple Sclerosis: Vidofludimus Fails Two Phase 3 Trials",
+  "description": "Vidofludimus calcium did not lower the risk of a first relapse in two Phase 3 relapsing MS trials of about 2,200 adults. What was reported and what comes next.",
+  "date": "2026-12-11",
+  "disease": "multiple-sclerosis",
+  "keywords": ["vidofludimus calcium", "relapsing multiple sclerosis", "ENSURE trials", "Immunic", "MS clinical trial", "MS pill"],
+  "summary": "On December 8, 2026, Immunic reported that its once-daily pill vidofludimus calcium missed the main goal in both Phase 3 ENSURE trials in relapsing multiple sclerosis. The company says it will stop developing the drug for relapsing MS. It was never approved, and MS has no cure.",
+  "sections": [
+    {
+      "h": "What was reported",
+      "p": [
+        "Immunic announced topline results from ENSURE-1 and ENSURE-2, two randomized, double-blind, placebo-controlled Phase 3 trials. Adults with relapsing MS took vidofludimus calcium 30 mg once a day or a placebo. ClinicalTrials.gov lists 1,121 people in ENSURE-1 and 1,100 in ENSURE-2.",
+        "The main goal was the time to a first relapse over up to 72 weeks. Neither trial met it."
+      ]
+    },
+    {
+      "h": "The numbers",
+      "p": [
+        "A hazard ratio below 1.0 means a lower risk. Results this close to 1.0, with p-values this high, are not strong enough to say the drug worked:"
+      ],
+      "ul": [
+        "ENSURE-1: hazard ratio 0.88 (95% CI 0.70 to 1.11; p = 0.269)",
+        "ENSURE-2: hazard ratio 0.87 (95% CI 0.70 to 1.10; p = 0.245)"
+      ]
+    },
+    {
+      "h": "Safety and next steps",
+      "p": [
+        "Immunic reported no new safety signals and says the decision to stop reflects a lack of benefit, not safety concerns. The company says the data do not support applying for approval in relapsing MS. It is ending development in that use, including the open-label extensions and a Phase 2 trial.",
+        "Work in progressive MS is under strategic review. Vidofludimus calcium is not approved anywhere."
+      ]
+    },
+    {
+      "h": "How to read these results",
+      "p": [
+        "These are company-reported topline results. Immunic says it is still analyzing the full data and plans to present it at a scientific meeting. A failed trial is useful news too. It shows this approach did not beat placebo in relapsing MS, and it spares people from waiting on a drug that will not arrive.",
+        "Other MS medicines remain available. This post is not medical advice. Anyone with MS should talk with their neurologist about treatment."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is there a cure for multiple sclerosis?",
+      "a": "No. MS has no cure. Current medicines aim to reduce relapses and slow disability. Vidofludimus calcium was being tested for the same goal and did not meet it in relapsing MS."
+    },
+    {
+      "q": "Did vidofludimus calcium fail in multiple sclerosis?",
+      "a": "In relapsing MS, yes. Both Phase 3 ENSURE trials missed their main goal, and Immunic is ending development for relapsing MS. Its use in progressive MS is under review."
+    },
+    {
+      "q": "Was vidofludimus calcium ever approved?",
+      "a": "No. It is not approved anywhere, and the company says the results do not support an application for relapsing MS."
+    }
+  ],
+  "sources": [
+    { "title": "Vidofludimus calcium fails Phase 3 ENSURE trials in relapsing MS", "publisher": "NeurologyLive, December 2026", "url": "https://www.neurologylive.com/view/vidofludimus-calcium-fails-phase-3-ensure-trials-relapsing-ms" }
+  ]
+}
