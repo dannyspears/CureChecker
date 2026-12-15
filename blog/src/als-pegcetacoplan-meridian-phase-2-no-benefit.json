@@ -1,0 +1,55 @@
+{
+  "slug": "als-pegcetacoplan-meridian-phase-2-no-benefit",
+  "title": "ALS: Pegcetacoplan Did Not Slow ALS in Phase 2 MERIDIAN Trial",
+  "description": "A Phase 2 trial of pegcetacoplan in 249 adults with ALS found no difference from placebo on the main measure. What was tested and what it means.",
+  "date": "2026-12-15",
+  "disease": "als",
+  "keywords": ["pegcetacoplan", "MERIDIAN trial", "ALS clinical trial", "complement C3", "ALS negative result"],
+  "summary": "A randomized Phase 2 trial called MERIDIAN found that pegcetacoplan, a drug that blocks the complement C3 protein, did not beat placebo in 249 adults with sporadic ALS. The results were published online on December 14, 2026. The drug is not approved for ALS, and ALS has no cure.",
+  "sections": [
+    {
+      "h": "What was tested",
+      "p": [
+        "Pegcetacoplan blocks complement C3, a part of the immune system that some researchers think may add to nerve damage in ALS. People in the trial injected themselves under the skin twice a week.",
+        "MERIDIAN was a multinational, randomized, double-blind, placebo-controlled Phase 2 trial. It enrolled adults with sporadic ALS, meaning ALS that does not run in the family. Two of every three people were assigned to the drug and one of every three to placebo, for up to 52 weeks."
+      ]
+    },
+    {
+      "h": "What the results showed",
+      "p": [
+        "In all, 249 people were randomized: 169 to pegcetacoplan and 80 to placebo. The main measure was a combined score of ALS function and survival at week 52. There was no significant difference between the two groups.",
+        "The authors conclude that pegcetacoplan did not slow disease progression or improve survival."
+      ]
+    },
+    {
+      "h": "Safety",
+      "p": [
+        "Side effects, serious side effects and infections were similar in the drug and placebo groups. The authors report no cases of meningococcal infection or sepsis, which are infections that complement-blocking drugs can raise the risk of."
+      ]
+    },
+    {
+      "h": "What it means",
+      "p": [
+        "This is a negative result for this drug in this trial. The authors say there is still a need for treatments that slow decline and extend life in ALS.",
+        "The paper was published online ahead of print. Some of its authors work for Apellis, a subsidiary of Biogen, which makes the drug. This post is based on the published abstract and is not medical advice."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does pegcetacoplan treat ALS?",
+      "a": "In this Phase 2 trial it did not slow ALS or improve survival compared with placebo. It is not approved for ALS."
+    },
+    {
+      "q": "Is there a cure for ALS?",
+      "a": "No. ALS has no cure. A few treatments can slow it for some people, and many drugs are being tested."
+    },
+    {
+      "q": "Was pegcetacoplan safe in the ALS trial?",
+      "a": "The trial reported similar rates of side effects, serious side effects and infections in the drug and placebo groups."
+    }
+  ],
+  "sources": [
+    { "title": "Efficacy and safety of pegcetacoplan, a complement C3 inhibitor, in adults with amyotrophic lateral sclerosis (MERIDIAN): a randomised, double-blind, placebo-controlled phase 2 clinical trial", "publisher": "Amyotrophic Lateral Sclerosis & Frontotemporal Degeneration, December 14, 2026 (PubMed)", "url": "https://pubmed.ncbi.nlm.nih.gov/43183117/" }
+  ]
+}
