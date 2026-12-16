@@ -338,7 +338,7 @@ window.CURECHECKER_DISEASES = [
     palette: "wine",
     category: "Infectious · Immune",
     summary: "There is still no cure for people in general, but on August 27, 2026 the FDA approved Bixlenvo, a once-daily two-drug pill for adults whose HIV is already controlled.",
-    updated: "Dec 12, 2026",
+    updated: "Dec 16, 2026",
     search: "HIV-1",
     pubmed: "\"HIV\"[ti] OR \"HIV-1\"[ti]",
     drugs: ["lenacapavir", "cabotegravir", "dolutegravir"],
