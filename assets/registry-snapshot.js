@@ -151,7 +151,7 @@ window.CURECHECKER_REGISTRY = {
     },
     "alzheimers": {
       "ctis": {
-        "total": 116,
+        "total": 117,
         "newest": [
           {
             "id": "2026-526902-34-00",
