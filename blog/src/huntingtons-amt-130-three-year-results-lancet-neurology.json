@@ -1,0 +1,67 @@
+{
+  "slug": "huntingtons-amt-130-three-year-results-lancet-neurology",
+  "title": "Huntington's Gene Therapy AMT-130: Three-Year Results Published",
+  "description": "The Lancet Neurology published 3-year results for Huntington's gene therapy AMT-130. It slowed decline versus outside controls, but this is not proof.",
+  "date": "2026-12-18",
+  "disease": "huntingtons",
+  "keywords": ["AMT-130", "ifezuntirgene inilparvovec", "Huntington's disease gene therapy", "uniQure", "Lancet Neurology", "Huntington's disease treatment", "Huntington's disease cure"],
+  "summary": "On December 14, 2026, The Lancet Neurology published three-year results from two early trials of AMT-130, a one-time gene therapy for Huntington's disease. People on the high dose declined less than matched outside patients, but the authors say the design cannot prove the drug caused the difference. It is not approved, and Huntington's disease still has no cure.",
+  "sections": [
+    {
+      "h": "What was published",
+      "p": [
+        "The Lancet Neurology published a pooled analysis of two Phase 1/2 trials of AMT-130 (ifezuntirgene inilparvovec), a gene therapy from uniQure. It is given once, by MRI-guided infusions into a deep brain area called the striatum. It is meant to lower the harmful huntingtin protein.",
+        "The trials enrolled adults aged 25 to 65 with early symptoms of Huntington's disease. One trial was in the U.S. and used sham surgery as a comparison. The other was open-label and in Europe. Both are still running."
+      ]
+    },
+    {
+      "h": "Who was treated",
+      "p": [
+        "Of 44 people assigned to a group, 29 received the gene therapy: 17 at the high dose and 12 at the low dose. By the data cutoff, 24 of the 29 had completed three years."
+      ]
+    },
+    {
+      "h": "What the results showed",
+      "ul": [
+        "The main measure was a combined score of movement, thinking and daily function (cUHDRS). The high-dose group changed by -0.38 points over three years, compared with -1.52 in matched outside patients from a registry called Enroll-HD (difference 1.14, 95% CI 0.38 to 1.90).",
+        "On Total Functional Capacity, a measure of daily living, the difference was 0.53 points (95% CI 0.04 to 1.01).",
+        "On a thinking-speed test (SDMT), the difference was 3.29 points, but it was not statistically significant (p = 0.057).",
+        "Four people on the high dose had serious side effects from inflammation in the central nervous system. All of them recovered without lasting effects."
+      ]
+    },
+    {
+      "h": "Why this is not proof",
+      "p": [
+        "The comparison group is not a randomized placebo group. It is made of matched patients from a separate registry. The authors write that confounding, placebo effects and other differences between the groups rule out firm conclusions about cause. The study was funded by uniQure.",
+        "The authors say a randomized Phase 3 trial is planned."
+      ]
+    },
+    {
+      "h": "Where approval stands",
+      "p": [
+        "AMT-130 is not approved anywhere. Our Huntington's report notes that uniQure filed for approval in the U.S. and U.K. in September 2026, and that the FDA accepted the application for priority review with a target decision date of May 1, 2027. Huntington's disease still has no cure."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is there a cure for Huntington's disease?",
+      "a": "No. No treatment has been shown to stop or reverse Huntington's disease. AMT-130 is an experimental gene therapy that is not approved."
+    },
+    {
+      "q": "Did the AMT-130 gene therapy slow Huntington's disease?",
+      "a": "In this analysis, people on the high dose declined less over three years than matched outside patients. The authors say the design cannot show the drug caused this, and a randomized trial is planned."
+    },
+    {
+      "q": "Is AMT-130 approved by the FDA?",
+      "a": "No. According to our Huntington's report, the FDA accepted the application for priority review, with a target decision date of May 1, 2027. That is a review, not an approval."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Safety and efficacy of ifezuntirgene inilparvovec for Huntington's disease: a 3-year pooled analysis of two phase 1/2 trials versus external controls",
+      "publisher": "The Lancet Neurology, online December 14, 2026 (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186682/"
+    }
+  ]
+}

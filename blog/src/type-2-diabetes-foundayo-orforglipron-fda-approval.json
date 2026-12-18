@@ -1,0 +1,61 @@
+{
+  "slug": "type-2-diabetes-foundayo-orforglipron-fda-approval",
+  "title": "FDA Approves Foundayo, a Daily GLP-1 Pill, for Type 2 Diabetes",
+  "description": "Eli Lilly says the FDA approved Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes. It is a treatment, not a cure.",
+  "date": "2026-12-18",
+  "disease": "type-2-diabetes",
+  "keywords": ["Foundayo", "orforglipron", "type 2 diabetes FDA approval", "GLP-1 pill", "ACHIEVE trials", "type 2 diabetes treatment"],
+  "summary": "Eli Lilly announced on December 11, 2026 that the FDA approved Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes. The results below are company-reported, and we read the news in trade press, not an FDA record. Type 2 diabetes still has no cure.",
+  "sections": [
+    {
+      "h": "What was approved",
+      "p": [
+        "Eli Lilly announced that the FDA approved Foundayo (orforglipron) as an add-on to diet and exercise to improve blood sugar control in adults with type 2 diabetes. It is a once-daily tablet that works like a GLP-1 medicine but is not an injection.",
+        "Foundayo was already approved in April 2026 for weight management. This is a separate approval for type 2 diabetes."
+      ]
+    },
+    {
+      "h": "What the company reported",
+      "ul": [
+        "In the ACHIEVE-3 trial, A1C (a blood test of average blood sugar) fell by 1.9 points on the 17.2 mg dose over 52 weeks, compared with 1.5 points on oral semaglutide 14 mg.",
+        "In the same comparison, body weight fell 8.2% on Foundayo and 5.3% on oral semaglutide.",
+        "In ACHIEVE-4, which had 2,749 adults, Lilly says Foundayo did not raise the risk of heart events compared with insulin glargine."
+      ]
+    },
+    {
+      "h": "Safety information",
+      "p": [
+        "The label carries a warning about thyroid C-cell tumors. The pill should not be used by people with a personal or family history of medullary thyroid cancer or a condition called MEN2.",
+        "Other warnings include pancreatitis, severe stomach problems, dehydration, gallbladder disease and low blood sugar when used with insulin or sulfonylureas. Common side effects include nausea, constipation, diarrhea, vomiting and stomach pain."
+      ]
+    },
+    {
+      "h": "What this does and does not mean",
+      "p": [
+        "These numbers come from Lilly, reported by a trade publication. We have not read an FDA approval record, and when our report checked, the Drugs@FDA database did not yet show it. The pill is a treatment that helps control blood sugar. It is not a cure.",
+        "People should talk with their own doctor about any medicine. Cure Checker does not give medical advice."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Foundayo a cure for type 2 diabetes?",
+      "a": "No. Type 2 diabetes has no cure today. Foundayo is a daily pill that helps control blood sugar along with diet and exercise."
+    },
+    {
+      "q": "What is Foundayo (orforglipron)?",
+      "a": "It is a once-daily GLP-1 pill from Eli Lilly. It was approved for weight management in April 2026 and, according to Lilly, for type 2 diabetes on December 11, 2026."
+    },
+    {
+      "q": "How well did Foundayo lower blood sugar?",
+      "a": "Lilly reports that in ACHIEVE-3, A1C fell by 1.9 points on the 17.2 mg dose, compared with 1.5 points on oral semaglutide 14 mg, over 52 weeks."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FDA approves oral orforglipron for glycemic control in type 2 diabetes",
+      "publisher": "HCPLive, December 2026",
+      "url": "https://www.hcplive.com/view/fda-approves-oral-orforglipron-for-glycemic-control-in-t2d"
+    }
+  ]
+}
