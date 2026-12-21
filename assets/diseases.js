@@ -142,7 +142,7 @@ window.CURECHECKER_DISEASES = [
     palette: "olive",
     category: "Genetic · Bone · \"Stone Man Syndrome\"",
     summary: "Three FDA-approved drugs now slow new bone growth. Two of them were approved in the last two months.",
-    updated: "Nov 16, 2026",
+    updated: "Dec 21, 2026",
     search: "fibrodysplasia ossificans progressiva",
     pubmed: "\"fibrodysplasia ossificans progressiva\"[ti]",
     drugs: ["palovarotene", "garetosmab", "zilurgisertib"],
