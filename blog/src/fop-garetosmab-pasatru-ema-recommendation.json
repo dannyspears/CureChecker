@@ -1,0 +1,73 @@
+{
+  "slug": "fop-garetosmab-pasatru-ema-recommendation",
+  "title": "FOP: EU Regulators Recommend Garetosmab (Pasatru)",
+  "description": "On Dec 11, 2026 the EMA's drug committee recommended Pasatru (garetosmab) for adults with FOP. What the trial showed, the safety notes and the next step.",
+  "date": "2026-12-22",
+  "disease": "fop",
+  "keywords": [
+    "garetosmab",
+    "Pasatru",
+    "fibrodysplasia ossificans progressiva",
+    "FOP treatment",
+    "EMA recommendation",
+    "Regeneron"
+  ],
+  "summary": "On December 11, 2026 the European Medicines Agency's drug committee (CHMP) recommended approval of Pasatru (garetosmab), made by Regeneron, for adults with fibrodysplasia ossificans progressiva (FOP). The European Commission still has to make the final decision. The trial showed far fewer new areas of extra bone, but it did not show that this kept people moving.",
+  "sections": [
+    {
+      "h": "What the EMA said",
+      "p": [
+        "The EMA's scientific committee, the CHMP, recommended a marketing authorisation for Pasatru (garetosmab) to prevent the formation of new bone outside the skeleton in adults with FOP, a very rare genetic condition. The EMA says current care does not prevent this new bone formation.",
+        "The recommendation is an intermediate step. It goes to the European Commission, which decides on approval for the whole EU. Each member state then decides on pricing and reimbursement."
+      ]
+    },
+    {
+      "h": "What the trial showed",
+      "p": [
+        "The recommendation rests on a randomised, double-blind study of 63 adults with FOP. At week 56, CT scans found 2 new areas of extra bone among 23 people given 10 mg/kg, 1 among 19 people given 3 mg/kg, and 19 among 21 people given placebo.",
+        "The EMA states that the study did not establish whether this reduction helped prevent loss of mobility."
+      ]
+    },
+    {
+      "h": "Safety",
+      "ul": [
+        "The most common side effects were abscesses, acne, nosebleeds and increased hair growth.",
+        "Some skin and soft tissue infections needed hospital treatment.",
+        "A study is planned to gather more long-term safety data."
+      ]
+    },
+    {
+      "h": "How it is given",
+      "p": [
+        "Pasatru is given as an intravenous infusion every four weeks, according to the EMA. Garetosmab was approved in the United States earlier in 2026, as covered on the FOP report."
+      ]
+    },
+    {
+      "h": "What it means",
+      "p": [
+        "If the European Commission agrees, it would be the first FOP medicine approved in the EU, according to the EMA. It is a treatment aimed at slowing new bone growth, not a cure. Anyone with FOP should discuss options with their care team."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is garetosmab approved in Europe?",
+      "a": "Not yet. The EMA's committee recommended it on December 11, 2026. The European Commission makes the final decision."
+    },
+    {
+      "q": "Does Pasatru cure FOP?",
+      "a": "No. It is meant to prevent new bone forming outside the skeleton. The trial did not show whether this protects movement."
+    },
+    {
+      "q": "What are the side effects of garetosmab?",
+      "a": "The EMA lists abscesses, acne, nosebleeds and increased hair growth as the most common. Some skin and soft tissue infections needed hospital treatment."
+    }
+  ],
+  "sources": [
+    {
+      "title": "First medicine in the EU for fibrodysplasia ossificans progressiva",
+      "publisher": "European Medicines Agency, December 11, 2026",
+      "url": "https://www.ema.europa.eu/en/news/first-medicine-eu-fibrodysplasia-ossificans-progressiva"
+    }
+  ]
+}

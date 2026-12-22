@@ -1,0 +1,72 @@
+{
+  "slug": "copd-dual-inhalers-cochrane-review-2026",
+  "title": "COPD: Cochrane Review Compares Dual Inhalers",
+  "description": "A Dec 2026 Cochrane review of 89 trials compares two kinds of COPD dual inhaler. Both cut flare-ups; the steroid type may save lives but raises pneumonia risk.",
+  "date": "2026-12-22",
+  "disease": "copd",
+  "keywords": [
+    "COPD inhalers",
+    "ICS/LABA",
+    "LABA/LAMA",
+    "Cochrane review",
+    "COPD exacerbations",
+    "pneumonia risk"
+  ],
+  "summary": "A Cochrane review published December 17, 2026 pooled 89 trials with 110,395 people with COPD. Both kinds of dual inhaler probably cut flare-ups by a similar amount. In people at high flare-up risk, the steroid-containing type probably gave a small survival edge but raised pneumonia risk. It tests no new drug.",
+  "sections": [
+    {
+      "h": "What the review did",
+      "p": [
+        "Cochrane researchers updated a 2018 review. They pooled 89 randomised trials with 110,395 adults with moderate to very severe COPD, comparing two kinds of dual inhaler and single-drug inhalers. The two kinds are a steroid plus a long-acting bronchodilator (ICS/LABA) and two long-acting bronchodilators (LABA/LAMA). The searches ran to November 2025.",
+        "The authors split people into a high flare-up risk group (26 trials) and a low-risk group (63 trials). Flare-up risk meant at least one flare-up in the year before entering the trial."
+      ]
+    },
+    {
+      "h": "Flare-ups",
+      "p": [
+        "In the high-risk group, both dual types probably lowered moderate-to-severe flare-ups by about the same amount compared with one long-acting bronchodilator (LABA) alone. The hazard ratios were 0.83 for LABA/LAMA and 0.85 for ICS/LABA (moderate certainty). Between the two dual types there was little to no difference."
+      ]
+    },
+    {
+      "h": "Survival and pneumonia",
+      "ul": [
+        "In the high-risk group, the steroid combination (ICS/LABA) probably gave a small survival advantage: about 5 more deaths per 1,000 people per year with LABA/LAMA (95% CI 0 to 11; moderate certainty).",
+        "In the low-risk group, deaths did not differ between treatments.",
+        "ICS/LABA probably raised pneumonia risk in the high-risk group, by about 43% to 61% compared with the other options (moderate certainty)."
+      ]
+    },
+    {
+      "h": "Other findings",
+      "p": [
+        "Both dual types may help more people reach a meaningful improvement in quality-of-life scores than single inhalers, but average gains often fell short of the minimum difference that matters. Serious side effects were similar across treatment classes."
+      ]
+    },
+    {
+      "h": "What it means",
+      "p": [
+        "The authors say treatment choice should weigh each person's flare-up risk against these benefits and harms. The review tests no new drug and gives no advice for any one person. Inhaler choice is a question for a doctor."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which COPD dual inhaler is better?",
+      "a": "For flare-ups, the Cochrane review found little to no difference between the two types. For high-risk people the steroid type probably had a small survival edge but more pneumonia. Talk with a doctor about individual risk."
+    },
+    {
+      "q": "Do COPD inhalers with steroids raise pneumonia risk?",
+      "a": "In this review, ICS/LABA inhalers probably increased pneumonia risk in people at high flare-up risk, with moderate certainty."
+    },
+    {
+      "q": "Is there a cure for COPD?",
+      "a": "No. This review compared existing inhalers that reduce flare-ups. It is not a cure."
+    }
+  ],
+  "sources": [
+    {
+      "title": "ICS/LABA versus LABA/LAMA and monotherapies for COPD: a systematic review and network meta-analysis",
+      "publisher": "Cochrane Database of Systematic Reviews, December 17, 2026 (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203273/"
+    }
+  ]
+}
