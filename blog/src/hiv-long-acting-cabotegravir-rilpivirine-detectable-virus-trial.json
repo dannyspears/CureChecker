@@ -1,0 +1,72 @@
+{
+  "slug": "hiv-long-acting-cabotegravir-rilpivirine-detectable-virus-trial",
+  "title": "HIV: Long-Acting Injections Helped People With Detectable Virus",
+  "description": "A randomized trial in Clinical Infectious Diseases: 88% on long-acting cabotegravir plus rilpivirine shots were suppressed at week 24 vs 55% staying on pills.",
+  "date": "2026-12-25",
+  "disease": "hiv",
+  "keywords": [
+    "cabotegravir",
+    "rilpivirine",
+    "long-acting HIV injection",
+    "HIV viremia",
+    "adherence",
+    "HIV treatment"
+  ],
+  "summary": "A randomized trial published December 22, 2026 in Clinical Infectious Diseases found that people with HIV who had a detectable virus and trouble taking daily pills were more likely to reach viral suppression at week 24 on long-acting cabotegravir plus rilpivirine shots (88%) than on continued pills (55%). The study was small, and it is not a cure.",
+  "sections": [
+    {
+      "h": "What the study did",
+      "p": [
+        "Long-acting cabotegravir plus rilpivirine (LA CAB+RPV) is an injected HIV treatment that is approved for people whose virus is already suppressed. This multicenter, open-label trial asked whether it also works for people who still have a detectable virus and difficulty taking pills.",
+        "Adults who had lived with HIV for at least 12 months and had an HIV-1 RNA level of at least 200 copies per milliliter were randomly assigned 1 to 1. One group started the injections right away. The other stayed on oral therapy until week 24, then switched. People with resistance to either drug were excluded."
+      ]
+    },
+    {
+      "h": "What it found",
+      "ul": [
+        "Of 61 people randomized, 45 met eligibility criteria and were analyzed. Median starting viral load was 35,000 copies/mL.",
+        "At week 24, 88.0% (22 of 25) of the immediate-injection group had a viral load under 200 copies/mL, versus 55.0% (11 of 20) of the pill group.",
+        "The relative risk of not reaching suppression was 0.27 (95% CI 0.08 to 0.86; P = .026).",
+        "The authors report the effect was sustained through week 52."
+      ]
+    },
+    {
+      "h": "Limits",
+      "p": [
+        "The study was small, open-label (everyone knew which treatment they got), and 16 of the 61 randomized people were left out of the analysis because they did not meet eligibility criteria. About 91% of participants were male. The abstract does not describe safety results in detail."
+      ]
+    },
+    {
+      "h": "What it means",
+      "p": [
+        "The authors conclude that immediate injections gave higher suppression than continued pills in this group, supporting use beyond people who are already stably suppressed. It is one small trial, and treatment decisions belong with a person's HIV care team. HIV has no cure; treatment keeps the virus controlled."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is there a cure for HIV?",
+      "a": "No. Current treatment, including long-acting injections, controls the virus but does not remove it."
+    },
+    {
+      "q": "Are long-acting HIV injections approved for people with detectable virus?",
+      "a": "This trial's abstract says the injections are approved for people whose virus is already suppressed. The trial tested use in people who were not, and it does not change the approval."
+    },
+    {
+      "q": "How many people were in the study?",
+      "a": "61 were randomized and 45 were analyzed: 25 in the immediate-injection group and 20 in the delayed-switch group."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Direct Initiation of Long-Acting Cabotegravir Plus Rilpivirine in People With HIV and Suboptimal Virologic Suppression: A Randomized Trial",
+      "publisher": "Clinical Infectious Diseases, Dec 22, 2026 (PubMed)",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42678348/"
+    },
+    {
+      "title": "Cure Checker HIV report",
+      "publisher": "Cure Checker",
+      "url": "https://www.curechecker.com/hiv.html"
+    }
+  ]
+}

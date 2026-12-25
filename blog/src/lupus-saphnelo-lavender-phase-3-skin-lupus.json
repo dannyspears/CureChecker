@@ -1,0 +1,78 @@
+{
+  "slug": "lupus-saphnelo-lavender-phase-3-skin-lupus",
+  "title": "Skin Lupus: Saphnelo Meets Goal in Phase 3 LAVENDER Trial",
+  "description": "AstraZeneca says Saphnelo met its main goal in the Phase 3 LAVENDER trial in cutaneous lupus (339 adults). No response rates yet; not approved for skin lupus.",
+  "date": "2026-12-25",
+  "disease": "lupus",
+  "keywords": [
+    "Saphnelo",
+    "anifrolumab",
+    "cutaneous lupus",
+    "skin lupus",
+    "LAVENDER trial",
+    "AstraZeneca",
+    "CLASI-70"
+  ],
+  "summary": "On December 22, 2026, AstraZeneca reported that its lupus drug Saphnelo (anifrolumab) met the main goal of LAVENDER, a Phase 3 trial in 339 adults with skin lupus (cutaneous lupus erythematosus). The result is company-reported, no response rates were released, and Saphnelo is not approved for skin lupus.",
+  "sections": [
+    {
+      "h": "What the company reported",
+      "p": [
+        "AstraZeneca announced on December 22, 2026 that the Phase 3 LAVENDER trial met its primary endpoint and all key secondary endpoints in cutaneous lupus erythematosus (CLE), the form of lupus that mainly affects the skin.",
+        "The trial ran for 52 weeks, compared Saphnelo with placebo, and enrolled 339 adults with chronic and/or subacute CLE. The main measure was CLASI-70 at week 24: a drop of at least 70 percent in the CLASI-A skin disease activity score."
+      ]
+    },
+    {
+      "h": "What is not known yet",
+      "ul": [
+        "The company did not release response rates or how large the difference from placebo was.",
+        "The results have not been peer reviewed. Full data are expected to go to regulators and to a future medical meeting.",
+        "Saphnelo is already approved for systemic lupus. It is not approved for skin lupus, and the company's announcement does not say it is."
+      ]
+    },
+    {
+      "h": "Safety",
+      "p": [
+        "AstraZeneca says the safety profile was consistent with what is already known for Saphnelo in systemic lupus. Detailed safety numbers have not been published."
+      ]
+    },
+    {
+      "h": "Why it matters",
+      "p": [
+        "Skin lupus can cause rashes, scarring and lasting marks, and the company's own announcement notes that no targeted therapy is currently approved specifically for it. Another Phase 3 skin-lupus program, Biogen's litifilimab, also reported a positive skin-lupus result earlier in December. Neither drug is approved for skin lupus yet, and neither is a cure."
+      ]
+    },
+    {
+      "h": "What to watch next",
+      "p": [
+        "The next steps are the detailed results and any filing with regulators. Until then, treatment choices belong with a person's own dermatology or rheumatology team."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is Saphnelo approved for skin lupus?",
+      "a": "No. It is approved for systemic lupus. The December 22 announcement is a trial result, not an approval."
+    },
+    {
+      "q": "Is there a cure for lupus?",
+      "a": "No. Lupus has no cure. This result is about controlling skin disease activity, and it comes from a company announcement that has not been peer reviewed."
+    },
+    {
+      "q": "What does CLASI-70 mean?",
+      "a": "It is a response measure: at least a 70 percent drop in the CLASI-A score, a rating of how active the skin disease is."
+    }
+  ],
+  "sources": [
+    {
+      "title": "SAPHNELO LAVENDER Phase III trial met primary endpoint and all key secondary endpoints in cutaneous lupus erythematosus",
+      "publisher": "AstraZeneca (via Investegate RNS), Dec 22, 2026",
+      "url": "https://www.investegate.co.uk/announcement/rns/astrazeneca--azn/saphnelo-met-primary-endpoint-in-phiii-cle-trial/9937623"
+    },
+    {
+      "title": "Cure Checker lupus report",
+      "publisher": "Cure Checker",
+      "url": "https://www.curechecker.com/lupus.html"
+    }
+  ]
+}
